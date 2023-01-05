@@ -25,6 +25,6 @@ Si vous souhaitez démarrer le contrôle de version sur des fichiers existants (
 répertoire vide), vous devrez probablement suivre ces fichiers et faire un commit initial. Vous
 pouvez le réaliser avec quelques commandes add qui spécifient les fichiers que vous souhaitez
 suivre, suivies par un git commit :
-`$ git add *.c`
-`$ git add LICENSE`
-`$ git commit -m 'initial project version'`
+- `$ git add *.c`
+- `$ git add LICENSE`
+- `$ git commit -m 'initial project version'`
