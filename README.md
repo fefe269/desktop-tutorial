@@ -15,9 +15,9 @@ Si vous commencez à suivre dans Git un projet **existant** qui n’est pas suiv
 vous n’avez qu’à vous positionner dans le répertoire du projet. Si vous ne l’avez jamais fait, cela se
 présente de différentes manières selon votre système d’exploitation :
     windows :
-    `$ cd C:/Users/user/my_project`
+   - `$ cd C:/Users/user/my_project`
     Entrer :
-    `$ git init`
+   - `$ git init`
 Cela crée un nouveau sous-répertoire nommé .git qui contient tous les fichiers nécessaires au
 dépôt — un squelette de dépôt Git. Pour l’instant, aucun fichier n’est encore versionné.
 
