@@ -18,6 +18,7 @@ présente de différentes manières selon votre système d’exploitation :
    - `$ cd C:/Users/user/my_project`
     Entrer :
    - `$ git init`
+   
 Cela crée un nouveau sous-répertoire nommé .git qui contient tous les fichiers nécessaires au
 dépôt — un squelette de dépôt Git. Pour l’instant, aucun fichier n’est encore versionné.
 
